@@ -9,4 +9,4 @@ The project consists of an electronic commerce which allows people to buy replac
 ![Class Diagram](https://i.ibb.co/RBrVDBq/Whats-App-Image-2021-09-28-at-11-48-22-AM.jpg)
 
 # 4. Architecture Diagram
-![Architecture Diagram](https://i.ibb.co/RBrVDBq/Whats-App-Image-2021-09-28-at-11-48-22-AM.jpg)
+![Architecture Diagram](https://i.ibb.co/4WpD4Xv/Whats-App-Image-2021-09-28-at-11-48-22-AM-1.jpg)
