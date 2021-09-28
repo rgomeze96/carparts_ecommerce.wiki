@@ -1,5 +1,5 @@
 # 1. Team logo
-![Team logo](https://ibb.co/6F47bRd)
+![Team logo](https://i.ibb.co/JHzw2Rh/Whats-App-Image-2021-09-28-at-8-41-42-AM.jpg)
 
 # 2. Definitive verbal model
 
