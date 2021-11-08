@@ -1,4 +1,4 @@
-## In order to have a team that programs efficiently we will implement the following programming rules.
+### In order to have a team that programs efficiently we will implement the following programming rules.
  
 (1)The first being, that all views must extend a layout master from /views/layout/app.blade.php; this avoids repeating the same code for the navbar etc. throughout all files in the application.
 
