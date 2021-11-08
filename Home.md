@@ -9,4 +9,6 @@
  You also have the option of entering administrator mode where you will find the following options to perform located in the drop-down menu, the first would be the create product where the administrator will add products with all their respective data, the second option is create tool loan where the loans of a respective product to a specific client are created, the third option is product list where all the registered products are found, you can edit or delete them, the fourth option is tool loan list where you will find the list of the Tool loan assets which you can edit or delete, finally, you have the option of user list where you will see all the users with their respective data which you can delete or edit.
 
 # Enlaces
-[3 most important sections](https://github.com/rgomeze96/carparts_ecommerce/wiki/3-most-important-sections-of-the-application#1-panel-del-administrador-para-editar-o-eliminar-los-productos)
+-[3 most important sections](https://github.com/rgomeze96/carparts_ecommerce/wiki/3-most-important-sections-of-the-application#1-panel-del-administrador-para-editar-o-eliminar-los-productos)
+-[Deliverable](https://github.com/rgomeze96/carparts_ecommerce/wiki/Deliverable)
+-[Interesting funcionality](https://github.com/rgomeze96/carparts_ecommerce/wiki/Interesting-Functionality)
