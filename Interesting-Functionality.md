@@ -2,6 +2,8 @@
 
 2. On the home page there is a popular products section that randomly selects 6 products from the database to show. The implementation is done in the HomeController on line 13 and in the view home.index and starts on line 18. 
 
+![](https://i.ibb.co/vvNvDDs/Whats-App-Image-2021-11-08-at-1-16-20-PM.jpg)
+
 3. On the home page, there is a section explaining how the Tool Loan Service works and there’s a button that takes you to the product.list page and filters the products to show the tools that are available to loan. This is implemented in the home.index page starting on line 37 and in the ProductController starting on line 54.
 
 4. In the “Create a New Tool Loan” form, instead of having to look back and forth from the list of users in order to find the ID of the user that is loaning the tool, there is a select input field implemented in the form that allows the administrator to quickly select the user. This is implemented in the admin.tool.create file starting on line 24.
