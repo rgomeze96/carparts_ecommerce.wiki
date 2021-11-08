@@ -1,8 +1,10 @@
-1. Filter products by name, using 1 letter or the entire name of the product. The input field is in the product.list file, and the implementation of the search function is done in the ProductController, starting at line 48.
+# 1. Filter products by name.
+Using 1 letter or the entire name of the product. The input field is in the product.list file, and the implementation of the search function is done in the ProductController, starting at line 48.
 
 ![](https://i.ibb.co/1QQwfL9/Whats-App-Image-2021-11-08-at-1-16-21-PM-1.jpg)
 
-2. On the home page there is a popular products section that randomly selects 6 products from the database to show. The implementation is done in the HomeController on line 13 and in the view home.index and starts on line 18. 
+# 2. Popular products section 
+On the home page there is a popular products section that randomly selects 6 products from the database to show. The implementation is done in the HomeController on line 13 and in the view home.index and starts on line 18. 
 
 ![](https://i.ibb.co/vvNvDDs/Whats-App-Image-2021-11-08-at-1-16-20-PM.jpg)
 
