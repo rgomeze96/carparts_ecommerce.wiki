@@ -10,5 +10,11 @@
 
 # Enlaces
 -[3 most important sections](https://github.com/rgomeze96/carparts_ecommerce/wiki/3-most-important-sections-of-the-application#1-panel-del-administrador-para-editar-o-eliminar-los-productos)
+
 -[Deliverable](https://github.com/rgomeze96/carparts_ecommerce/wiki/Deliverable)
+
 -[Interesting funcionality](https://github.com/rgomeze96/carparts_ecommerce/wiki/Interesting-Functionality)
+
+-[Programming rules] (https://github.com/rgomeze96/carparts_ecommerce/wiki/Programming-Rules)
+
+-[Programming Style Guide](https://github.com/rgomeze96/carparts_ecommerce/wiki/Programming-Style-Guide)
