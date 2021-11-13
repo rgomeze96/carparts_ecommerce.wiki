@@ -20,6 +20,7 @@ On the home page there is a popular products section that randomly selects 6 pro
 
 # 8. Balance
 In the product.showCart view, the user can see the remaining balance on the account. This is implemented on line 11.
+
 ![](https://i.ibb.co/9W2pDXg/Whats-App-Image-2021-11-12-at-7-38-25-PM.jpg)
 
 9. In the product.showCart view, the user can see the total sales price of all the items they currently have in their cart. This is implemented on line 27.
