@@ -18,7 +18,8 @@ On the home page there is a popular products section that randomly selects 6 pro
 
 7. In the admin.user.list view that allows administrators to modify and delete the users. If the user has a tool out on loan the administrator is not able to delete the account and they would have to return the tool before they could delete the user. This is implemented in the admin.user.list view starting on line 39.
 
-8. In the product.showCart view, the user can see the remaining balance on the account. This is implemented on line 11.
+# 8. Balance
+In the product.showCart view, the user can see the remaining balance on the account. This is implemented on line 11.
 ![](https://i.ibb.co/9W2pDXg/Whats-App-Image-2021-11-12-at-7-38-25-PM.jpg)
 
 9. In the product.showCart view, the user can see the total sales price of all the items they currently have in their cart. This is implemented on line 27.
