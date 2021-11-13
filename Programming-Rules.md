@@ -1,9 +1,13 @@
 ### In order to have a team that programs efficiently we will implement the following programming rules.
  
 # General
+* Only implement use of Setters and getters
 
 # Moleds
-
+* Definition of Setters and getters.
+* Always inherit from Model.
+* Model name always in singular.
+* 
 # Controllers
 
 # Views
