@@ -15,7 +15,7 @@ In the product.showCart view, the user can see the remaining balance on the acco
 
 ![](https://i.ibb.co/9W2pDXg/Whats-App-Image-2021-11-12-at-7-38-25-PM.jpg)
 
-10. Change the permission access.
+# 10. Change the permission access.
 
 In the admin.user.list view, an administrator is able to change the permission access that an account has without having to go into the database to make the change, this is implemented starting on line 89, this is done with radio check buttons in order to make it easier for the administrator.
 
