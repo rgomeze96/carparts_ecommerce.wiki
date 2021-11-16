@@ -19,4 +19,4 @@
 
 - [Programming Style Guide](https://github.com/rgomeze96/carparts_ecommerce/wiki/Programming-Style-Guide)
 
-- [API] (https://github.com/rgomeze96/carparts_ecommerce/wiki/API)
+- [API](https://github.com/rgomeze96/carparts_ecommerce/wiki/API)
