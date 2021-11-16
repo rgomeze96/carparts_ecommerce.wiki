@@ -1,7 +1,7 @@
 # Members:
 - Juan Pablo Peña
 - Juan Sebastián Sanín
-- Rafel Gómez
+- Rafael Gómez
 
 # Short Description:
  Ecommerce car tools store where you will find the best valued tools with their respective prices on the home page. You will also find the option to register to start all interaction with the website. After successfully registering, you will proceed to make the respective login with the registered data, at that moment you will find at the top of the page the options you have to navigate, the first is products which will find all the registered products and you can add them to the cart of purchases, also add a review and value them, the second option is show cart where you will find all the added products and the purchase option for said products, when making the purchase you will be redirected where it will show the current balance.
