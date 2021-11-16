@@ -5,7 +5,7 @@
 * The administrator aspects of the application must not be accessible by normal clients; this prevents many issues.
 * All tables added to the MySQL database must be done through migrations, this allows fellow developers to reproduce the application and the database in the same order and fashion as originally made by the developers. 
 
-# Moleds
+# Models
 * Always inherit from Model.
 * Definition of Setters and getters.
 * Always write method to validate data.
